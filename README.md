@@ -5,9 +5,6 @@
 Throughout my academic journey and professional experiences, I have had the opportunity to work with multiple programming languages, frameworks, and development tools. Most recently, I was part of a mobile application development team, where I contributed to features that had a direct impact on both the user experience and product quality. I was involved in the integration of analytics platforms such as Firebase Analytics and PostHog, implemented improvements to the interface and navigation, and participated in writing backend unit tests. I was also responsible for developing a new feature that helps differentiate the application from its competitors.
 
 I consider my main strengths to be my communication skills, adaptability, and openness to feedback. I am highly motivated, eager to learn, and enjoy working in a team.
-
-You can find some of my projects at:
-https://github.com/diogorsgoncalves
   
   <h5>Connect with me:</h5>
   <p align="left">
