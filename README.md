@@ -1,10 +1,13 @@
 <h3 align="left">About me:</h3>
 <p align="left">
-  My name is Diogo Gonçalves, and I am currently in my last year of a Bachelor's degree in Computer Systems Engineering at IPCA. I am looking for a curricular internship in this field, where I aim to improve my technical skills and contribute to the company's quality.
-  
-  I have experience in multiple programming languages, frameworks, and software development tools and I have a preference for back-end development. However, I am open to other challenges.
-  
-  My strengths are, undoubtedly, both my communication and adaptability skills. I am a person who is very receptive to feedback and always eager to acquire new knowledge.
+  My name is Diogo Gonçalves, and I recently completed a Bachelor's degree in Computer Systems Engineering at IPCA. I am currently looking for a professional opportunity in the software development field, with a particular interest in backend development.
+
+Throughout my academic journey and professional experiences, I have had the opportunity to work with multiple programming languages, frameworks, and development tools. Most recently, I was part of a mobile application development team, where I contributed to features that had a direct impact on both the user experience and product quality. I was involved in the integration of analytics platforms such as Firebase Analytics and PostHog, implemented improvements to the interface and navigation, and participated in writing backend unit tests. I was also responsible for developing a new feature that helps differentiate the application from its competitors.
+
+I consider my main strengths to be my communication skills, adaptability, and openness to feedback. I am highly motivated, eager to learn, and enjoy working in a team.
+
+You can find some of my projects at:
+https://github.com/diogorsgoncalves
   
   <h5>Connect with me:</h5>
   <p align="left">
